@@ -18,6 +18,6 @@
 
 <br/><br/>
 
-<sub>FORTNITE PROJECT · 2026 · December 24, 2026</sub>
+<sub>FORTNITE PROJECT · 2026 · December 25, 2026</sub>
 
 </div>
